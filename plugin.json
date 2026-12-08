@@ -1,0 +1,15 @@
+{
+  "name": "agy-cache-guard",
+  "displayName": "Agy Cache Guard",
+  "version": "1.0.0",
+  "description": "Ultra-lightweight PreInvocation guard hook for Google Antigravity that pauses before expensive 0% prompt-cache cold starts on large idle sessions.",
+  "logo": "assets/logo.svg",
+  "author": "EliaukoaYoW",
+  "homepage": "https://github.com/EliaukoaYoW/agy-cache-guard",
+  "repository": "https://github.com/EliaukoaYoW/agy-cache-guard",
+  "suggestedPrompts": [
+    "Summarize this session into a compact handoff note so I can continue in a fresh conversation",
+    "Explain how to tune agy-cache-guard thresholds for my workflow",
+    "Check my recent conversations for high-context 0% prompt-cache cold starts"
+  ]
+}

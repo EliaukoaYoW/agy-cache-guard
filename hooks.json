@@ -1,0 +1,12 @@
+{
+  "agy-cache-guard": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/cache-guard.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Agy Cache Guard Logo">
+  <defs>
+    <linearGradient id="shieldGrad" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="32" y1="26" x2="96" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 14L106 30V62C106 89 88 106 64 114C40 106 22 89 22 62V30L64 14Z" fill="url(#shieldGrad)"/>
+  <path d="M64 22L98 35V61.5C98 83.5 83.2 98 64 105C44.8 98 30 83.5 30 61.5V35L64 22Z" fill="url(#innerGrad)"/>
+  <path d="M68 38L47 67H62L59 90L81 60H66L68 38Z" fill="#34D399" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round"/>
+</svg>

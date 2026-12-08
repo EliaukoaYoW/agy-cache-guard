@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "minContextTokens": 180000,
+  "minIdleMinutes": 10,
+  "mode": "confirm",
+  "bypassWindowSeconds": 120,
+  "language": "en",
+  "desktopNotification": false
+}
