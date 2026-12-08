@@ -43,6 +43,10 @@
 
 `PreInvocation` 钩子会在真正消耗额度之前自动暂停，并给出清晰提示：
 
+<p align="center">
+  <img src="assets/preview-zh.png" alt="Agy Cache Guard 拦截预览" width="100%" />
+</p>
+
 ```text
 [Agy Cache Guard] 检测到高额 0% 缓存冷启动风险（已在调用模型前暂停）
 - 当前上下文：约 265.7K tokens（阈值：180K）

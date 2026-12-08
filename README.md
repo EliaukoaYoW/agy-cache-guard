@@ -43,6 +43,10 @@ When you trigger a model call in a session where:
 
 the `PreInvocation` hook pauses execution **before billing a single token** and shows:
 
+<p align="center">
+  <img src="assets/preview-en.png" alt="Agy Cache Guard Pause Preview" width="100%" />
+</p>
+
 ```text
 [Agy Cache Guard] High 0% prompt-cache cold-start risk detected (paused before model call)
 - Current context: ~265.7K tokens (threshold: 180K)
