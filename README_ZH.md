@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" width="76" height="76" alt="Agy Cache Guard Logo" />
+  <img src="assets/logo.png" width="76" height="76" alt="Agy Cache Guard Logo" />
   <h1>Agy Cache Guard</h1>
   <p><strong>专为 Google Antigravity 打造的超轻量 <code>PreInvocation</code> 缓存保护钩子</strong></p>
   <p>在大上下文会话长时间静置后、调用模型之前主动拦截提醒，避免昂贵的 0% 缓存冷启动悄悄烧光你的 5 小时和周额度。</p>

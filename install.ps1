@@ -16,6 +16,7 @@ Copy-Item (Join-Path $ScriptDir "config.json") (Join-Path $TargetDir "config.jso
 Copy-Item (Join-Path $ScriptDir "README.md") (Join-Path $TargetDir "README.md") -Force
 Copy-Item (Join-Path $ScriptDir "README_ZH.md") (Join-Path $TargetDir "README_ZH.md") -Force
 Copy-Item (Join-Path $ScriptDir "LICENSE") (Join-Path $TargetDir "LICENSE") -Force
+Copy-Item (Join-Path $ScriptDir "assets\logo.png") (Join-Path $TargetDir "assets\logo.png") -Force
 Copy-Item (Join-Path $ScriptDir "assets\logo.svg") (Join-Path $TargetDir "assets\logo.svg") -Force
 Copy-Item (Join-Path $ScriptDir "scripts\cache-guard.mjs") (Join-Path $TargetDir "scripts\cache-guard.mjs") -Force
 

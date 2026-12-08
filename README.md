@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.svg" width="76" height="76" alt="Agy Cache Guard Logo" />
+  <img src="assets/logo.png" width="76" height="76" alt="Agy Cache Guard Logo" />
   <h1>Agy Cache Guard</h1>
   <p><strong>Ultra-lightweight <code>PreInvocation</code> guard hook for Google Antigravity</strong></p>
   <p>Stop silently burning your 5-hour and weekly quota on 0% prompt-cache cold starts in large idle sessions.</p>

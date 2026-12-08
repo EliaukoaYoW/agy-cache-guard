@@ -1,16 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Agy Cache Guard Logo">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
   <defs>
-    <linearGradient id="shieldGrad" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="border" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#6366F1"/>
       <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
-    <linearGradient id="innerGrad" x1="32" y1="26" x2="96" y2="104" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.96"/>
+    <linearGradient id="shieldStroke" x1="34" y1="26" x2="94" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="50" y1="42" x2="78" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
   </defs>
-  <path d="M64 14L106 30V62C106 89 88 106 64 114C40 106 22 89 22 62V30L64 14Z" fill="url(#shieldGrad)"/>
-  <path d="M64 22L98 35V61.5C98 83.5 83.2 98 64 105C44.8 98 30 83.5 30 61.5V35L64 22Z" fill="url(#innerGrad)"/>
-  <path d="M68 38L47 67H62L59 90L81 60H66L68 38Z" fill="#34D399" stroke="#E2E8F0" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bg)" stroke="url(#border)" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="37" stroke="#1E293B" stroke-width="4"/>
+  <path d="M64 27 A37 37 0 1 1 32 82.5" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M64 28 L93 39 V62 C93 80.5 80.5 94 64 100 C47.5 94 35 80.5 35 62 V39 L64 28 Z" fill="#0B1220" stroke="url(#shieldStroke)" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M67.5 41 L49.5 66.5 H62.5 L59.5 87 L78.5 60.5 H65.5 L67.5 41 Z" fill="url(#bolt)" stroke="#ECFDF5" stroke-width="1.5" stroke-linejoin="round"/>
 </svg>
